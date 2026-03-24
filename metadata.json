@@ -1,0 +1,7 @@
+{
+  "name": "FoodPass Receipt & Payment",
+  "description": "Scan QR codes to pay for food and manage your digital receipts with ease.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
